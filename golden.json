@@ -1,0 +1,602 @@
+[
+  {
+    "request": "vpn unavailable",
+    "service": "vpn",
+    "team": "Network",
+    "priority": "high"
+  },
+  {
+    "request": "Need help with remote access",
+    "service": "vpn",
+    "team": "Network",
+    "priority": "high"
+  },
+  {
+    "request": "My tunnel stopped working",
+    "service": "vpn",
+    "team": "Network",
+    "priority": "high"
+  },
+  {
+    "request": "vpn error today",
+    "service": "vpn",
+    "team": "Network",
+    "priority": "high"
+  },
+  {
+    "request": "Cannot use remote access",
+    "service": "vpn",
+    "team": "Network",
+    "priority": "high"
+  },
+  {
+    "request": "tunnel issue after update",
+    "service": "vpn",
+    "team": "Network",
+    "priority": "high"
+  },
+  {
+    "request": "Please check vpn",
+    "service": "vpn",
+    "team": "Network",
+    "priority": "high"
+  },
+  {
+    "request": "remote access is slow",
+    "service": "vpn",
+    "team": "Network",
+    "priority": "high"
+  },
+  {
+    "request": "Unable to open tunnel",
+    "service": "vpn",
+    "team": "Network",
+    "priority": "high"
+  },
+  {
+    "request": "vpn fails on startup",
+    "service": "vpn",
+    "team": "Network",
+    "priority": "high"
+  },
+  {
+    "request": "email unavailable",
+    "service": "email",
+    "team": "Messaging",
+    "priority": "normal"
+  },
+  {
+    "request": "Need help with mailbox",
+    "service": "email",
+    "team": "Messaging",
+    "priority": "normal"
+  },
+  {
+    "request": "My outlook stopped working",
+    "service": "email",
+    "team": "Messaging",
+    "priority": "normal"
+  },
+  {
+    "request": "email error today",
+    "service": "email",
+    "team": "Messaging",
+    "priority": "normal"
+  },
+  {
+    "request": "Cannot use mailbox",
+    "service": "email",
+    "team": "Messaging",
+    "priority": "normal"
+  },
+  {
+    "request": "outlook issue after update",
+    "service": "email",
+    "team": "Messaging",
+    "priority": "normal"
+  },
+  {
+    "request": "Please check email",
+    "service": "email",
+    "team": "Messaging",
+    "priority": "normal"
+  },
+  {
+    "request": "mailbox is slow",
+    "service": "email",
+    "team": "Messaging",
+    "priority": "normal"
+  },
+  {
+    "request": "Unable to open outlook",
+    "service": "email",
+    "team": "Messaging",
+    "priority": "normal"
+  },
+  {
+    "request": "email fails on startup",
+    "service": "email",
+    "team": "Messaging",
+    "priority": "normal"
+  },
+  {
+    "request": "payroll unavailable",
+    "service": "payroll",
+    "team": "Finance",
+    "priority": "high"
+  },
+  {
+    "request": "Need help with payslip",
+    "service": "payroll",
+    "team": "Finance",
+    "priority": "high"
+  },
+  {
+    "request": "My salary stopped working",
+    "service": "payroll",
+    "team": "Finance",
+    "priority": "high"
+  },
+  {
+    "request": "payroll error today",
+    "service": "payroll",
+    "team": "Finance",
+    "priority": "high"
+  },
+  {
+    "request": "Cannot use payslip",
+    "service": "payroll",
+    "team": "Finance",
+    "priority": "high"
+  },
+  {
+    "request": "salary issue after update",
+    "service": "payroll",
+    "team": "Finance",
+    "priority": "high"
+  },
+  {
+    "request": "Please check payroll",
+    "service": "payroll",
+    "team": "Finance",
+    "priority": "high"
+  },
+  {
+    "request": "payslip is slow",
+    "service": "payroll",
+    "team": "Finance",
+    "priority": "high"
+  },
+  {
+    "request": "Unable to open salary",
+    "service": "payroll",
+    "team": "Finance",
+    "priority": "high"
+  },
+  {
+    "request": "payroll fails on startup",
+    "service": "payroll",
+    "team": "Finance",
+    "priority": "high"
+  },
+  {
+    "request": "laptop unavailable",
+    "service": "laptop",
+    "team": "Hardware",
+    "priority": "normal"
+  },
+  {
+    "request": "Need help with notebook",
+    "service": "laptop",
+    "team": "Hardware",
+    "priority": "normal"
+  },
+  {
+    "request": "My workstation stopped working",
+    "service": "laptop",
+    "team": "Hardware",
+    "priority": "normal"
+  },
+  {
+    "request": "laptop error today",
+    "service": "laptop",
+    "team": "Hardware",
+    "priority": "normal"
+  },
+  {
+    "request": "Cannot use notebook",
+    "service": "laptop",
+    "team": "Hardware",
+    "priority": "normal"
+  },
+  {
+    "request": "workstation issue after update",
+    "service": "laptop",
+    "team": "Hardware",
+    "priority": "normal"
+  },
+  {
+    "request": "Please check laptop",
+    "service": "laptop",
+    "team": "Hardware",
+    "priority": "normal"
+  },
+  {
+    "request": "notebook is slow",
+    "service": "laptop",
+    "team": "Hardware",
+    "priority": "normal"
+  },
+  {
+    "request": "Unable to open workstation",
+    "service": "laptop",
+    "team": "Hardware",
+    "priority": "normal"
+  },
+  {
+    "request": "laptop fails on startup",
+    "service": "laptop",
+    "team": "Hardware",
+    "priority": "normal"
+  },
+  {
+    "request": "printer unavailable",
+    "service": "printer",
+    "team": "Hardware",
+    "priority": "low"
+  },
+  {
+    "request": "Need help with printing",
+    "service": "printer",
+    "team": "Hardware",
+    "priority": "low"
+  },
+  {
+    "request": "My toner stopped working",
+    "service": "printer",
+    "team": "Hardware",
+    "priority": "low"
+  },
+  {
+    "request": "printer error today",
+    "service": "printer",
+    "team": "Hardware",
+    "priority": "low"
+  },
+  {
+    "request": "Cannot use printing",
+    "service": "printer",
+    "team": "Hardware",
+    "priority": "low"
+  },
+  {
+    "request": "toner issue after update",
+    "service": "printer",
+    "team": "Hardware",
+    "priority": "low"
+  },
+  {
+    "request": "Please check printer",
+    "service": "printer",
+    "team": "Hardware",
+    "priority": "low"
+  },
+  {
+    "request": "printing is slow",
+    "service": "printer",
+    "team": "Hardware",
+    "priority": "low"
+  },
+  {
+    "request": "Unable to open toner",
+    "service": "printer",
+    "team": "Hardware",
+    "priority": "low"
+  },
+  {
+    "request": "printer fails on startup",
+    "service": "printer",
+    "team": "Hardware",
+    "priority": "low"
+  },
+  {
+    "request": "wifi unavailable",
+    "service": "wifi",
+    "team": "Network",
+    "priority": "normal"
+  },
+  {
+    "request": "Need help with wireless",
+    "service": "wifi",
+    "team": "Network",
+    "priority": "normal"
+  },
+  {
+    "request": "My wi-fi stopped working",
+    "service": "wifi",
+    "team": "Network",
+    "priority": "normal"
+  },
+  {
+    "request": "wifi error today",
+    "service": "wifi",
+    "team": "Network",
+    "priority": "normal"
+  },
+  {
+    "request": "Cannot use wireless",
+    "service": "wifi",
+    "team": "Network",
+    "priority": "normal"
+  },
+  {
+    "request": "wi-fi issue after update",
+    "service": "wifi",
+    "team": "Network",
+    "priority": "normal"
+  },
+  {
+    "request": "Please check wifi",
+    "service": "wifi",
+    "team": "Network",
+    "priority": "normal"
+  },
+  {
+    "request": "wireless is slow",
+    "service": "wifi",
+    "team": "Network",
+    "priority": "normal"
+  },
+  {
+    "request": "Unable to open wi-fi",
+    "service": "wifi",
+    "team": "Network",
+    "priority": "normal"
+  },
+  {
+    "request": "wifi fails on startup",
+    "service": "wifi",
+    "team": "Network",
+    "priority": "normal"
+  },
+  {
+    "request": "calendar unavailable",
+    "service": "calendar",
+    "team": "Messaging",
+    "priority": "low"
+  },
+  {
+    "request": "Need help with meetings",
+    "service": "calendar",
+    "team": "Messaging",
+    "priority": "low"
+  },
+  {
+    "request": "My scheduling stopped working",
+    "service": "calendar",
+    "team": "Messaging",
+    "priority": "low"
+  },
+  {
+    "request": "calendar error today",
+    "service": "calendar",
+    "team": "Messaging",
+    "priority": "low"
+  },
+  {
+    "request": "Cannot use meetings",
+    "service": "calendar",
+    "team": "Messaging",
+    "priority": "low"
+  },
+  {
+    "request": "scheduling issue after update",
+    "service": "calendar",
+    "team": "Messaging",
+    "priority": "low"
+  },
+  {
+    "request": "Please check calendar",
+    "service": "calendar",
+    "team": "Messaging",
+    "priority": "low"
+  },
+  {
+    "request": "meetings is slow",
+    "service": "calendar",
+    "team": "Messaging",
+    "priority": "low"
+  },
+  {
+    "request": "Unable to open scheduling",
+    "service": "calendar",
+    "team": "Messaging",
+    "priority": "low"
+  },
+  {
+    "request": "calendar fails on startup",
+    "service": "calendar",
+    "team": "Messaging",
+    "priority": "low"
+  },
+  {
+    "request": "crm unavailable",
+    "service": "crm",
+    "team": "SalesOps",
+    "priority": "high"
+  },
+  {
+    "request": "Need help with salesforce",
+    "service": "crm",
+    "team": "SalesOps",
+    "priority": "high"
+  },
+  {
+    "request": "My leads stopped working",
+    "service": "crm",
+    "team": "SalesOps",
+    "priority": "high"
+  },
+  {
+    "request": "crm error today",
+    "service": "crm",
+    "team": "SalesOps",
+    "priority": "high"
+  },
+  {
+    "request": "Cannot use salesforce",
+    "service": "crm",
+    "team": "SalesOps",
+    "priority": "high"
+  },
+  {
+    "request": "leads issue after update",
+    "service": "crm",
+    "team": "SalesOps",
+    "priority": "high"
+  },
+  {
+    "request": "Please check crm",
+    "service": "crm",
+    "team": "SalesOps",
+    "priority": "high"
+  },
+  {
+    "request": "salesforce is slow",
+    "service": "crm",
+    "team": "SalesOps",
+    "priority": "high"
+  },
+  {
+    "request": "Unable to open leads",
+    "service": "crm",
+    "team": "SalesOps",
+    "priority": "high"
+  },
+  {
+    "request": "crm fails on startup",
+    "service": "crm",
+    "team": "SalesOps",
+    "priority": "high"
+  },
+  {
+    "request": "storage unavailable",
+    "service": "storage",
+    "team": "Cloud",
+    "priority": "normal"
+  },
+  {
+    "request": "Need help with drive",
+    "service": "storage",
+    "team": "Cloud",
+    "priority": "normal"
+  },
+  {
+    "request": "My files stopped working",
+    "service": "storage",
+    "team": "Cloud",
+    "priority": "normal"
+  },
+  {
+    "request": "storage error today",
+    "service": "storage",
+    "team": "Cloud",
+    "priority": "normal"
+  },
+  {
+    "request": "Cannot use drive",
+    "service": "storage",
+    "team": "Cloud",
+    "priority": "normal"
+  },
+  {
+    "request": "files issue after update",
+    "service": "storage",
+    "team": "Cloud",
+    "priority": "normal"
+  },
+  {
+    "request": "Please check storage",
+    "service": "storage",
+    "team": "Cloud",
+    "priority": "normal"
+  },
+  {
+    "request": "drive is slow",
+    "service": "storage",
+    "team": "Cloud",
+    "priority": "normal"
+  },
+  {
+    "request": "Unable to open files",
+    "service": "storage",
+    "team": "Cloud",
+    "priority": "normal"
+  },
+  {
+    "request": "storage fails on startup",
+    "service": "storage",
+    "team": "Cloud",
+    "priority": "normal"
+  },
+  {
+    "request": "benefits unavailable",
+    "service": "benefits",
+    "team": "HR",
+    "priority": "low"
+  },
+  {
+    "request": "Need help with insurance",
+    "service": "benefits",
+    "team": "HR",
+    "priority": "low"
+  },
+  {
+    "request": "My enrollment stopped working",
+    "service": "benefits",
+    "team": "HR",
+    "priority": "low"
+  },
+  {
+    "request": "benefits error today",
+    "service": "benefits",
+    "team": "HR",
+    "priority": "low"
+  },
+  {
+    "request": "Cannot use insurance",
+    "service": "benefits",
+    "team": "HR",
+    "priority": "low"
+  },
+  {
+    "request": "enrollment issue after update",
+    "service": "benefits",
+    "team": "HR",
+    "priority": "low"
+  },
+  {
+    "request": "Please check benefits",
+    "service": "benefits",
+    "team": "HR",
+    "priority": "low"
+  },
+  {
+    "request": "insurance is slow",
+    "service": "benefits",
+    "team": "HR",
+    "priority": "low"
+  },
+  {
+    "request": "Unable to open enrollment",
+    "service": "benefits",
+    "team": "HR",
+    "priority": "low"
+  },
+  {
+    "request": "benefits fails on startup",
+    "service": "benefits",
+    "team": "HR",
+    "priority": "low"
+  }
+]

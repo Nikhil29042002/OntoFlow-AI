@@ -1,4 +1,4 @@
-# Byte-compiled / optimized / DLL files
+﻿# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OntoFlow local files
+.venv/
+.bootstrap/
+__pycache__/
+.pytest_cache/
+.env
+*.sqlite*
+.ruff_cache/
+.streamlit/secrets.toml
+*.zip

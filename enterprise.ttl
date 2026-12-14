@@ -1,0 +1,132 @@
+@prefix of: <https://example.org/ontoflow#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+of:alias a owl:DatatypeProperty ;
+    rdfs:domain of:Service .
+
+of:benefits a of:Service ;
+    rdfs:label "benefits" ;
+    of:alias "benefits",
+        "enrollment",
+        "insurance" ;
+    of:guide "Review the enrollment window in the HR portal." ;
+    of:owner of:HR ;
+    of:priority "low" .
+
+of:calendar a of:Service ;
+    rdfs:label "calendar" ;
+    of:alias "calendar",
+        "meetings",
+        "scheduling" ;
+    of:guide "Check the meeting time zone and organizer." ;
+    of:owner of:Messaging ;
+    of:priority "low" .
+
+of:crm a of:Service ;
+    rdfs:label "crm" ;
+    of:alias "crm",
+        "leads",
+        "salesforce" ;
+    of:guide "Record the affected sales view and timestamp." ;
+    of:owner of:SalesOps ;
+    of:priority "high" .
+
+of:email a of:Service ;
+    rdfs:label "email" ;
+    of:alias "email",
+        "mailbox",
+        "outlook" ;
+    of:guide "Check mailbox capacity and the messaging status page." ;
+    of:owner of:Messaging ;
+    of:priority "normal" .
+
+of:guide a owl:DatatypeProperty ;
+    rdfs:domain of:Service .
+
+of:laptop a of:Service ;
+    rdfs:label "laptop" ;
+    of:alias "laptop",
+        "notebook",
+        "workstation" ;
+    of:guide "Record the asset tag and check the charging indicator." ;
+    of:owner of:Hardware ;
+    of:priority "normal" .
+
+of:owner a owl:ObjectProperty ;
+    rdfs:domain of:Service ;
+    rdfs:range of:Team .
+
+of:payroll a of:Service ;
+    rdfs:label "payroll" ;
+    of:alias "payroll",
+        "payslip",
+        "salary" ;
+    of:guide "Confirm the pay period in the employee portal." ;
+    of:owner of:Finance ;
+    of:priority "high" .
+
+of:printer a of:Service ;
+    rdfs:label "printer" ;
+    of:alias "printer",
+        "printing",
+        "toner" ;
+    of:guide "Check the print queue and paper tray." ;
+    of:owner of:Hardware ;
+    of:priority "low" .
+
+of:priority a owl:DatatypeProperty ;
+    rdfs:domain of:Service .
+
+of:storage a of:Service ;
+    rdfs:label "storage" ;
+    of:alias "drive",
+        "files",
+        "storage" ;
+    of:guide "Check the cloud quota and synchronization status." ;
+    of:owner of:Cloud ;
+    of:priority "normal" .
+
+of:vpn a of:Service ;
+    rdfs:label "vpn" ;
+    of:alias "remote access",
+        "tunnel",
+        "vpn" ;
+    of:guide "Check the VPN client status and confirm internet connectivity." ;
+    of:owner of:Network ;
+    of:priority "high" .
+
+of:wifi a of:Service ;
+    rdfs:label "wifi" ;
+    of:alias "wi-fi",
+        "wifi",
+        "wireless" ;
+    of:guide "Confirm the office location and network name." ;
+    of:owner of:Network ;
+    of:priority "normal" .
+
+of:Cloud a of:Team ;
+    rdfs:label "Cloud" .
+
+of:Finance a of:Team ;
+    rdfs:label "Finance" .
+
+of:HR a of:Team ;
+    rdfs:label "HR" .
+
+of:SalesOps a of:Team ;
+    rdfs:label "SalesOps" .
+
+of:Hardware a of:Team ;
+    rdfs:label "Hardware" .
+
+of:Messaging a of:Team ;
+    rdfs:label "Messaging" .
+
+of:Network a of:Team ;
+    rdfs:label "Network" .
+
+of:Team a owl:Class .
+
+of:Service a owl:Class .
+
